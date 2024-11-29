@@ -10,7 +10,8 @@
 ## 회의록
 
 - [팀 빌딩 및 기획 회의](https://github.com/boostcampwm-2024/web06-harmony/wiki/1%EC%A3%BC%EC%B0%A8-%EC%9B%94%EC%9A%94%EC%9D%BC-%ED%8C%80-%EB%B9%8C%EB%94%A9-%EB%B0%8F-%EA%B8%B0%ED%9A%8D-%ED%9A%8C%EC%9D%98)
-- [두번 째 기획 회의](https://github.com/boostcampwm-2024/web06-harmony/wiki/1%EC%A3%BC%EC%B0%A8-%ED%99%94%EC%9A%94%EC%9D%BC-%ED%9A%8C%EC%9D%98)
+- [두 번째 기획 회의](https://github.com/boostcampwm-2024/web06-harmony/wiki/1%EC%A3%BC%EC%B0%A8-%ED%99%94%EC%9A%94%EC%9D%BC-%ED%9A%8C%EC%9D%98)
+- [세 번째 기획 회의](https://github.com/boostcampwm-2024/web06-harmony/wiki/1%EC%A3%BC%EC%B0%A8-%EC%88%98%EC%9A%94%EC%9D%BC-%EA%B8%B0%ED%9A%8D-%ED%9A%8C%EC%9D%98)
 
 ## 데일리 스크럼
 
