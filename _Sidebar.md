@@ -1,7 +1,7 @@
 
 ## 팀
 
-[팀 포카드]()
+[팀 포카드](https://github.com/boostcampwm-2024/web06-harmony/wiki/%ED%8C%80-%ED%8F%AC%EC%B9%B4%EB%93%9C)
 
 ## 팀 문화
 
