@@ -6,7 +6,7 @@
 ## 팀 문화
 
 [그라운드 룰]()  
-[컨벤션]()  
+[컨벤션](https://github.com/boostcampwm-2024/web06-harmony/wiki/%EC%BD%94%EB%93%9C-%EC%BB%A8%EB%B0%B4%EC%85%98)  
 [협업 전략](https://github.com/boostcampwm-2024/web06-harmony/wiki/%ED%98%91%EC%97%85-%EC%A0%84%EB%9E%B5)
 
 <details>
