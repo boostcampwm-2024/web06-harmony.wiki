@@ -9,7 +9,10 @@
 [컨벤션]()  
 [협업 전략](https://github.com/boostcampwm-2024/web06-harmony/wiki/%ED%98%91%EC%97%85-%EC%A0%84%EB%9E%B5)
 
-## 회의록
+<details>
+  <summary>
+    <h2>회의록</h2>
+  </summary>
 
 - [1. 팀 빌딩 및 기획 회의](https://github.com/boostcampwm-2024/web06-harmony/wiki/1%EC%A3%BC%EC%B0%A8-%EC%9B%94%EC%9A%94%EC%9D%BC-%ED%8C%80-%EB%B9%8C%EB%94%A9-%EB%B0%8F-%EA%B8%B0%ED%9A%8D-%ED%9A%8C%EC%9D%98)
 - [2. 두 번째 기획 회의](https://github.com/boostcampwm-2024/web06-harmony/wiki/1%EC%A3%BC%EC%B0%A8-%ED%99%94%EC%9A%94%EC%9D%BC-%ED%9A%8C%EC%9D%98)
@@ -20,6 +23,13 @@
 - [7. 실시간 통신 기술 회의](https://github.com/boostcampwm-2024/web06-harmony/wiki/2%EC%A3%BC%EC%B0%A8-%EC%88%98%EC%9A%94%EC%9D%BC-%EC%8B%A4%EC%8B%9C%EA%B0%84-%EA%B8%B0%EC%88%A0-%ED%9A%8C%EC%9D%98)
 - [8. 실시간 목표치, 발표 준비 회의](https://github.com/boostcampwm-2024/web06-harmony/wiki/2%EC%A3%BC%EC%B0%A8-%EB%AA%A9%EC%9A%94%EC%9D%BC-%EC%8B%A4%EC%8B%9C%EA%B0%84-%EB%AA%A9%ED%91%9C%EC%B9%98,-%EB%B0%9C%ED%91%9C-%EA%B4%80%EB%A0%A8-%ED%9A%8C%EC%9D%98)
 - [9. 3주차 주간 계획 회의](https://github.com/boostcampwm-2024/web06-harmony/wiki/3%EC%A3%BC%EC%B0%A8-%EC%9B%94%EC%9A%94%EC%9D%BC-%EC%A3%BC%EA%B0%84-%EA%B3%84%ED%9A%8D-%ED%9A%8C%EC%9D%98)
+- [10. 4주차 주간 계획 회의](https://github.com/boostcampwm-2024/web06-harmony/wiki/4%EC%A3%BC%EC%B0%A8-%EC%A3%BC%EA%B0%84-%EA%B3%84%ED%9A%8D-%ED%9A%8C%EC%9D%98)
+- [11. 4주차 팀 목표 재설정 회의](https://github.com/boostcampwm-2024/web06-harmony/wiki/4%EC%A3%BC%EC%B0%A8-%ED%8C%80-%EB%AA%A9%ED%91%9C-%EC%9E%AC%EC%84%A4%EC%A0%95-%ED%9A%8C%EC%9D%98)
+- [12. 4주차 기능 추가 회의](https://github.com/boostcampwm-2024/web06-harmony/wiki/4%EC%A3%BC%EC%B0%A8-%EA%B8%B0%EB%8A%A5-%EC%B6%94%EA%B0%80-%ED%9A%8C%EC%9D%98)
+- [13. 플래닝 포커 회의](https://github.com/boostcampwm-2024/web06-harmony/wiki/4%EC%A3%BC%EC%B0%A8-%ED%94%8C%EB%9E%98%EB%8B%9D-%ED%8F%AC%EC%BB%A4-%ED%9A%8C%EC%9D%98)
+</details>
+
+
 
 ## 데일리 스크럼
 
