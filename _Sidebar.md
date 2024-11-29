@@ -15,6 +15,11 @@
 - [2. 두 번째 기획 회의](https://github.com/boostcampwm-2024/web06-harmony/wiki/1%EC%A3%BC%EC%B0%A8-%ED%99%94%EC%9A%94%EC%9D%BC-%ED%9A%8C%EC%9D%98)
 - [3. 세 번째 기획 회의](https://github.com/boostcampwm-2024/web06-harmony/wiki/1%EC%A3%BC%EC%B0%A8-%EC%88%98%EC%9A%94%EC%9D%BC-%EA%B8%B0%ED%9A%8D-%ED%9A%8C%EC%9D%98)
 - [4. 기획 공유 발표 전 회의](https://github.com/boostcampwm-2024/web06-harmony/wiki/1%EC%A3%BC%EC%B0%A8-%EB%AA%A9%EC%9A%94%EC%9D%BC-%ED%9A%8C%EC%9D%98)
+- [5. 라이브러리, 개발 환경 관련 회의](https://github.com/boostcampwm-2024/web06-harmony/wiki/2%EC%A3%BC%EC%B0%A8-%EC%9B%94%EC%9A%94%EC%9D%BC-%ED%9A%8C%EC%9D%98)
+- [6. 모노레포 관련 회의](https://github.com/boostcampwm-2024/web06-harmony/wiki/2%EC%A3%BC%EC%B0%A8-%ED%99%94%EC%9A%94%EC%9D%BC-%EA%B0%9C%EB%B0%9C-%ED%99%98%EA%B2%BD-%EA%B4%80%EB%A0%A8-%ED%9A%8C%EC%9D%98)
+- [7. 실시간 통신 기술 회의](https://github.com/boostcampwm-2024/web06-harmony/wiki/2%EC%A3%BC%EC%B0%A8-%EC%88%98%EC%9A%94%EC%9D%BC-%EC%8B%A4%EC%8B%9C%EA%B0%84-%EA%B8%B0%EC%88%A0-%ED%9A%8C%EC%9D%98)
+- [8. 실시간 목표치, 발표 준비 회의](https://github.com/boostcampwm-2024/web06-harmony/wiki/2%EC%A3%BC%EC%B0%A8-%EB%AA%A9%EC%9A%94%EC%9D%BC-%EC%8B%A4%EC%8B%9C%EA%B0%84-%EB%AA%A9%ED%91%9C%EC%B9%98,-%EB%B0%9C%ED%91%9C-%EA%B4%80%EB%A0%A8-%ED%9A%8C%EC%9D%98)
+- [9. 3주차 주간 계획 회의](https://github.com/boostcampwm-2024/web06-harmony/wiki/3%EC%A3%BC%EC%B0%A8-%EC%9B%94%EC%9A%94%EC%9D%BC-%EC%A3%BC%EA%B0%84-%EA%B3%84%ED%9A%8D-%ED%9A%8C%EC%9D%98)
 
 ## 데일리 스크럼
 
