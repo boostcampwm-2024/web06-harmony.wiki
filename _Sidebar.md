@@ -7,7 +7,6 @@
 
 [그라운드 룰](https://github.com/boostcampwm-2024/web06-harmony/wiki/%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0)  
 [컨벤션](https://github.com/boostcampwm-2024/web06-harmony/wiki/%EC%BD%94%EB%93%9C-%EC%BB%A8%EB%B2%A4%EC%85%98)  
-[협업 전략](https://github.com/boostcampwm-2024/web06-harmony/wiki/%ED%98%91%EC%97%85-%EC%A0%84%EB%9E%B5)
 
 <details>
   <summary>
