@@ -5,8 +5,6 @@
 
 <div align="center">
 
-<br />
-
 [🔗 배포 링크](https://boost-harmony.kro.kr)
 
 [🔗 팀 노션](https://harmony-by-4card.notion.site/Harmony-133c9475000c80d88c9cdda300b6b4cd)
@@ -45,6 +43,7 @@
 ## 시스템 아키텍처
 
 <br />
+
 <!-- 핵심 경험 -->
 
 ## 기술 스택
