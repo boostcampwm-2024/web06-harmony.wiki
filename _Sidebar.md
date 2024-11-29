@@ -27,10 +27,11 @@
 - [11. 4주차 팀 목표 재설정 회의](https://github.com/boostcampwm-2024/web06-harmony/wiki/4%EC%A3%BC%EC%B0%A8-%ED%8C%80-%EB%AA%A9%ED%91%9C-%EC%9E%AC%EC%84%A4%EC%A0%95-%ED%9A%8C%EC%9D%98)
 - [12. 4주차 기능 추가 회의](https://github.com/boostcampwm-2024/web06-harmony/wiki/4%EC%A3%BC%EC%B0%A8-%EA%B8%B0%EB%8A%A5-%EC%B6%94%EA%B0%80-%ED%9A%8C%EC%9D%98)
 - [13. 4주차 플래닝 포커 회의](https://github.com/boostcampwm-2024/web06-harmony/wiki/4%EC%A3%BC%EC%B0%A8-%ED%94%8C%EB%9E%98%EB%8B%9D-%ED%8F%AC%EC%BB%A4-%ED%9A%8C%EC%9D%98)
-</details>
 - [14. 5주차 주간 계획 회의](https://github.com/boostcampwm-2024/web06-harmony/wiki/5%EC%A3%BC%EC%B0%A8-%EC%A3%BC%EA%B0%84-%EA%B3%84%ED%9A%8D-%ED%9A%8C%EC%9D%98)
 - [15. 5주차 칸반 보드 회의](https://github.com/boostcampwm-2024/web06-harmony/wiki/5%EC%A3%BC%EC%B0%A8-%EC%B9%B8%EB%B0%98%EB%B3%B4%EB%93%9C-%EA%B0%9C%EC%84%A0-%ED%9A%8C%EC%9D%98)
 - [16. 5주차 데모 및 최종 발표 회의](https://github.com/boostcampwm-2024/web06-harmony/wiki/5%EC%A3%BC%EC%B0%A8-%EB%8D%B0%EB%AA%A8-%EB%B0%8F-%EC%B5%9C%EC%A2%85-%EB%B0%9C%ED%91%9C-%EC%A4%80%EB%B9%84-%ED%9A%8C%EC%9D%98)
+</details>
+
 
 
 ## 데일리 스크럼
