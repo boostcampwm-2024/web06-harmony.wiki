@@ -30,13 +30,13 @@
 
 ### 담당자, 라벨, 우선순위 등 태그를 지정해요
 
-<img width="1243" alt="스크린샷 2024-11-29 오후 9 32 02" src="https://github.com/user-attachments/assets/45ece965-e5af-4249-8ceb-837437fd442a">
+<img width="1243" alt="스크린샷 2024-11-29 오후 9 32 02" src="https://github.com/user-attachments/assets/45ece965-e5af-4249-8ceb-837437fd442a" />
 
 <br />
 
 ### 프로젝트 현황을 한눈에 확인해요
 
-<img width="1243" alt="스크린샷 2024-11-29 오후 9 32 57" src="https://github.com/user-attachments/assets/8e21bc87-93eb-487c-b664-57a3e3629e59">
+<img width="1243" alt="스크린샷 2024-11-29 오후 9 32 57" src="https://github.com/user-attachments/assets/8e21bc87-93eb-487c-b664-57a3e3629e59" />
 
 <br />
 
