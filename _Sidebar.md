@@ -8,10 +8,7 @@
 [그라운드 룰](https://github.com/boostcampwm-2024/web06-harmony/wiki/%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0)  
 [컨벤션](https://github.com/boostcampwm-2024/web06-harmony/wiki/%EC%BD%94%EB%93%9C-%EC%BB%A8%EB%B2%A4%EC%85%98)  
 
-<details>
-  <summary>
-    <h2>회의록</h2>
-  </summary>
+<h2>회의록</h2>
 
 - [1. 1주차 팀 빌딩 및 기획 회의](https://github.com/boostcampwm-2024/web06-harmony/wiki/1%EC%A3%BC%EC%B0%A8-%EC%9B%94%EC%9A%94%EC%9D%BC-%ED%8C%80-%EB%B9%8C%EB%94%A9-%EB%B0%8F-%EA%B8%B0%ED%9A%8D-%ED%9A%8C%EC%9D%98)
 - [2. 1주차 두 번째 기획 회의](https://github.com/boostcampwm-2024/web06-harmony/wiki/1%EC%A3%BC%EC%B0%A8-%ED%99%94%EC%9A%94%EC%9D%BC-%ED%9A%8C%EC%9D%98)
@@ -30,8 +27,8 @@
 - [15. 5주차 이미지 업로드 관련 회의]()
 - [16. 5주차 칸반 보드 회의](https://github.com/boostcampwm-2024/web06-harmony/wiki/5%EC%A3%BC%EC%B0%A8-%EC%B9%B8%EB%B0%98%EB%B3%B4%EB%93%9C-%EA%B0%9C%EC%84%A0-%ED%9A%8C%EC%9D%98)
 - [17. 5주차 데모 및 최종 발표 회의](https://github.com/boostcampwm-2024/web06-harmony/wiki/5%EC%A3%BC%EC%B0%A8-%EB%8D%B0%EB%AA%A8-%EB%B0%8F-%EC%B5%9C%EC%A2%85-%EB%B0%9C%ED%91%9C-%EC%A4%80%EB%B9%84-%ED%9A%8C%EC%9D%98)
-</details>
 
+## 개발 일지
 
 
 ## 데일리 스크럼
