@@ -28,7 +28,7 @@
 - [16. 5주차 칸반 보드 회의](https://github.com/boostcampwm-2024/web06-harmony/wiki/5%EC%A3%BC%EC%B0%A8-%EC%B9%B8%EB%B0%98%EB%B3%B4%EB%93%9C-%EA%B0%9C%EC%84%A0-%ED%9A%8C%EC%9D%98)
 - [17. 5주차 데모 및 최종 발표 회의](https://github.com/boostcampwm-2024/web06-harmony/wiki/5%EC%A3%BC%EC%B0%A8-%EB%8D%B0%EB%AA%A8-%EB%B0%8F-%EC%B5%9C%EC%A2%85-%EB%B0%9C%ED%91%9C-%EC%A4%80%EB%B9%84-%ED%9A%8C%EC%9D%98)
 
-## 개발 일지
+## 개발 및 학습 일지
 
 
 ## 데일리 스크럼
