@@ -30,7 +30,7 @@
 
 ## 개발 및 학습 일지
 
-- [환경변수 검증하기](https://github.com/boostcampwm-2024/web06-harmony/wiki/%ED%99%98%EA%B2%BD-%EB%B3%80%EC%88%98-%EA%B2%80%EC%A6%9D%ED%95%98%EA%B8%B0)
+- [환경변수 검증하기](https://github.com/boostcampwm-2024/web06-harmony/wiki/%ED%99%98%EA%B2%BD%EB%B3%80%EC%88%98-%EA%B2%80%EC%A6%9D%ED%95%98%EA%B8%B0)
 
 ## 데일리 스크럼
 
