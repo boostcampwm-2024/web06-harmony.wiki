@@ -57,13 +57,8 @@ yarn add turbo
 }
 ```
 
-<aside>
-🚀
-
-turbo는 `tasks` 대신 `pipeline`을 사용한다 !
-`tasks`를 사용하면 **parse error** 발생 !
-
-</aside>
+🚀 turbo는 `tasks` 대신 `pipeline`을 사용한다 !
+ `tasks`를 사용하면 **parse error** 발생 !
 
 ## 설명
 
