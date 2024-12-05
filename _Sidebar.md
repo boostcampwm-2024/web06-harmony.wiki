@@ -32,6 +32,7 @@
 
 - [환경변수 검증하기](https://github.com/boostcampwm-2024/web06-harmony/wiki/%ED%99%98%EA%B2%BD%EB%B3%80%EC%88%98-%EA%B2%80%EC%A6%9D%ED%95%98%EA%B8%B0)
 - [prefetchQuery & suspense](https://github.com/boostcampwm-2024/web06-harmony/wiki/prefetchQuery-%EC%99%80-suspense)
+- [turborepo로 모노레포 구성하기](https://github.com/boostcampwm-2024/web06-harmony/wiki/turborepo%EB%A1%9C-%EB%AA%A8%EB%85%B8%EB%A0%88%ED%8F%AC-%EA%B5%AC%EC%84%B1%ED%95%98%EA%B8%B0)
 
 ## 데일리 스크럼
 
